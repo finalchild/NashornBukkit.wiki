@@ -16,7 +16,7 @@ on(PlayerJoinEvent, function(event) {
 * `listener`: 이벤트가 발생했을 때 행할 동작입니다. 함수를 받습니다.
 * `eventPriority`: Bukkit API에서 사용되는 이벤트 중요도(`EventPriority.NORMAL` 등)입니다. 보통 생략합니다.
 
-## 함수.on(event, eventPriority)
+## 동작.on(event, eventPriority)
 ``` javascript
 (function(event) {
   event.getPlayer().sendMessage("반갑습니다");
@@ -30,3 +30,12 @@ on(PlayerJoinEvent, function(event) {
 
 # 처리할 수 있는 이벤트 목록
 Bukkit API에서 사용할 수 있는 이벤트 모두를 사용할 수 있습니다.(커스텀 이벤트 포함)
+
+# 동작 작성하기
+동작은
+```
+function(event) {
+  // 동작
+}
+```
+의 형태로 작성하게 됩니다. 추가예정
