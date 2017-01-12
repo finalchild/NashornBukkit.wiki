@@ -1,1 +1,1 @@
-Welcome to the NashornBukkit wiki!
+[[홈]]
