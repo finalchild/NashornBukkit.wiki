@@ -4,7 +4,7 @@ on 함수는 [[이벤트 처리|이벤트의 이해]]를 위해 사용되는 함
 on 함수의 사용법에는 두 가지가 있습니다.
 
 ## on(event, listener)
-```
+``` javascript
 on(PlayerJoinEvent, function(event) {
   event.getPlayer().sendMessage("반갑습니다");
 });
@@ -12,7 +12,7 @@ on(PlayerJoinEvent, function(event) {
 처럼 사용합니다.
 
 ## 함수.on(event)
-```
+``` javascript
 (function(event) {
   event.getPlayer().sendMessage("반갑습니다");
 }).on(PlayerJoinEvent);
