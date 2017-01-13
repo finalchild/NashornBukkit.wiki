@@ -15,7 +15,7 @@ onCommand("hi", function(src, args) {
 * `name`: 명령어 이름입니다. '/'를 빼고 적습니다. 예를 들어 "/hi" 명령어를 등록하고 싶다면 "hi"를 적습니다.
 * `executor`: 명령어가 보내졌을 때 행할 동작입니다. 함수를 받습니다.
 
-## 동작.onCommand(name)
+## <Function>.onCommand(name)
 ``` javascript
 (function(src, args) {
   src.sendMessage("좋은 하루 보내세요^^");
