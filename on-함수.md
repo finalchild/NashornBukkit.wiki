@@ -33,9 +33,17 @@ Bukkit API에서 사용할 수 있는 이벤트 모두를 사용할 수 있습�
 
 # 동작 작성하기
 동작은
-```
+``` javascript
 function(event) {
   // 동작
 }
 ```
-의 형태로 작성하게 됩니다. 추가예정
+의 형태로 작성하게 됩니다. event에 처리될 이벤트가 들어갑니다.
+
+## event 생략
+``` javascript
+function() {
+  // 동작
+}
+```
+처럼 event를 생략해도 됩니다. 동작 코드 안에서 event 대신 this를 사용하게 됩니다.
