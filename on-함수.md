@@ -38,9 +38,9 @@ function(event) {
   // 동작
 }
 ```
-의 형태로 작성하게 됩니다. event에 처리될 이벤트가 들어갑니다.
+의 형태로 작성하게 됩니다. 인자로 처리될 이벤트를 받습니다.
 
-## event 생략
+## event 인자 생략
 ``` javascript
 function() {
   // 동작
