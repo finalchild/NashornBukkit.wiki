@@ -42,11 +42,3 @@ function(event) {
 
 ## 인자 목록
 * `event`: 처리되는 이벤트 객체입니다. `event.getPlayer()`(이벤트에 관련된 플레이어를 가져온다)처럼 이벤트의 정보를 가져오거나 `event.setCancelled(true)`(이벤트를 취소한다)처럼 이벤트의 내용을 바꾸는 데 사용합니다.
-
-## `event` 인자 생략
-``` javascript
-function() {
-  // 동작
-}
-```
-처럼 `event` 인자를 생략해도 됩니다. 동작 코드 안에서 `event` 대신 `this`를 사용하게 됩니다.
